@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio Website Using HTML & CSS</title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <a href="#" class="logo">Portfolio.</a>
+        <ul>
+            <li class="active"><a href="#">Home</a></li>
+            <!-- <li><a href="#">About</a></li> -->
+            <!-- <li><a href="#">Portfolio</a></li>
+            <li><a href="#">Service</a></li> -->
+            <li class="active"><a href="#contact-section">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="bars-animation">
+        <div class="bar" style="--i:6;"></div>
+        <div class="bar" style="--i:5;"></div>
+        <div class="bar" style="--i:4;"></div>
+        <div class="bar" style="--i:3;"></div>
+        <div class="bar" style="--i:2;"></div>
+        <div class="bar" style="--i:1;"></div>
+    </div>
+
+    <section class="home">
+        <div class="home-info">
+            <h1>Ayush Kumar</h1>
+            <h2>I'm an AI Engineer</h2>
+            <p>I'm a passionate AI Engineer dedicated to building intelligent solutions that solve real-world problems. With a strong foundation in machine learning, deep learning, and data science, I thrive on transforming complex datasets into actionable insights and innovative applications. My goal is to create AI systems that are not only powerful and efficient but also ethical and transparent.</p>
+            <div class="btn-sci">
+                <a href="#" class="btn" download>
+                    Download Resume
+                </a>
+                <div class="sci">
+                    <a href="https://github.com" target="_blank"><i class='bx bxl-github'></i></a>
+                    <a href="https://www.linkedin.com/in/ayush-kumar-b707a9376?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank"><i class='bx bxl-linkedin'></i></a>
+                    <a href= "https://www.instagram.com/_ayush__bhumihar_?igsh=MWVrYTEwZ2l1dTJyZw==" target="_blank"><i class='bx bxl-instagram'></i></a>
+                    <!-- <a href="#"><i class='bx bxl-youtube'></i></a> -->
+                </div>
+            </div>
+        </div>
+
+        <div class="home-img">
+            <div class="img-box">
+                <div class="img-item">
+                    <img src="home.png" alt="">
+                </div>
+            </div>     
+
+        </div>
+    </section>
+
+    <section class="contact" id="contact-section">
+        <div class="contact-content">
+            <h2 class="heading">Contact <span>Me</span></h2>
+            <p>Have a question or want to collaborate? I'd love to hear from you!</p>
+            <div class="contact-info">
+                <p><i class='bx bxs-phone'></i> +91 725 7924 777</p>
+                <p><i class='bx bxs-envelope'></i> ayushbgp2020@gmail.com</p>
+                <p><i class='bx bxs-location-plus'></i> Chennai, India</p>
+            </div>
+        </div>
+    </section>
+
+</body>
+
+</html>
